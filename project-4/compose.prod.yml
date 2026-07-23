@@ -1,0 +1,18 @@
+
+services:
+  backend:
+    image: ishabb/project-4-backend:v1
+    container_name: node-backend  
+    environment:
+      - "5500"
+    restart: unless-stopped  
+
+
+  frontend:
+    image: ishabb/project-4-frontend:v1
+    container_name: react-frontend
+    ports:
+      - "8000:80"
+    depends_on:
+      - backend 
+    restart: unless-stopped
