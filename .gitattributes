@@ -1,2 +1,7 @@
 *.yml linguist-detectable=true
 *.yaml linguist-detectable=true
+
+
+
+.github/**/*.yml linguist-detectable=true linguist-vendored=false
+.github/**/*.yaml linguist-detectable=true linguist-vendored=false
